@@ -1,1 +1,1 @@
-The ASEADO Details Website (aseado-details) is the official product, architecture, and developer showcase portal for the ASEADO Ecosystem.
+The ASEADO Details Website (aseado-details) is the official product, architecture, and developer showcase portal for the ASEADO Ecosystem..
